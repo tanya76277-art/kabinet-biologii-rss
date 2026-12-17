@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0">
   <channel>
     <title>Кабинет биологии</title>
     <link>https://kondratenkotany.ucoz.ru/</link>
     <description>Учебные материалы по биологии и химии, методические идеи и анонсы авторских разработок.</description>
     <language>ru</language>
     <lastBuildDate>Thu, 17 Dec 2026 16:32:24 +0300</lastBuildDate>
-    <atom:link href="https://raw.githubusercontent.com/tanya76277-art/kabinet-biologii-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Презентация «Понятие о кислотах и солях», 8 класс (химия)</title>
       <link>https://infourok.ru/magazin-materialov/prezentaciya-ponyatie-o-kislotah-i-solyah-8-klass-himiya-2149368</link>
